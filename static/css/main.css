@@ -1,0 +1,16 @@
+.navbar {
+    background-color: #000000; 
+  
+}
+body{
+    background-color: #ebeff5;
+}
+#total-orders{
+    background-color: #4cb4c7;
+}
+#orders-delivered{
+    background-color: #4c984d;
+}
+#orders-pending{
+    background-color: #7a7a7a;
+}
